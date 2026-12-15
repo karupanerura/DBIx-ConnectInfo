@@ -1,4 +1,4 @@
 name = "DBIx-ConnectInfo"
-# badges = ["travis"]
+badges = ["github-actions/test.yml"]
 module_maker="ModuleBuildTiny"
 
