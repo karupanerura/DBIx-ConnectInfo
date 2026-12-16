@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/DBIx-ConnectInfo/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/DBIx-ConnectInfo/actions)
 # NAME
 
 DBIx::ConnectInfo - connect info manager for DBI
